@@ -38,4 +38,4 @@ const { url } = await studio.listen(8095, "127.0.0.1");
 
 ## License
 
-MIT License. Copyright (c) 2026 Nahian Akhtar, Subvenyx Systems International.
+Apache License, Version 2.0. Copyright (c) 2026 Nahian Akhtar, Subvenyx Systems International.

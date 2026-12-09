@@ -6,6 +6,9 @@ on:
   pull_request:
     branches: [main]
 
+permissions:
+  contents: read
+
 jobs:
   test-and-bench:
     name: Node 22 ESM Tests & Golden Eval Benchmark
