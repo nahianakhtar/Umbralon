@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use Umbralon in research, benchmarks, or production software, please cite it as below."
+type: software
+title: "Umbralon: Fullstack Systems Workbench, Retrieval Evaluation, and Print Verification Engine"
+version: 1.0.0
+date-released: "2026-12-08"
+license: Apache-2.0
+url: "https://subvenyx.com/notes/Umbralon.html"
+repository-code: "https://github.com/nahianakhtar/Umbralon"
+authors:
+  - family-names: "Akhtar"
+    given-names: "Nahian"
+    affiliation: "Subvenyx Systems International"
+    email: "ceo@subvenyx.com"
